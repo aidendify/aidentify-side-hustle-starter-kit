@@ -1,0 +1,57 @@
+# Side Hustle Starter Kit — Example Config
+
+# Copy this file to config.yaml and fill in YOUR answers.
+# It turns your side hustle from a vague idea into a trackable project.
+# No special tooling — plain YAML you can read and edit in any text editor.
+
+# --- Your pick (from worksheets/hustle-picker.md) ---
+hustle:
+  name: "Freelance writing"          # The ONE hustle you picked
+  one_liner: "I help local cafés write short, clear Instagram captions that turn followers into customers."
+  target_customer: "local cafés and small restaurants"
+  start_date: "2026-08-16"
+  hours_per_week: 8                  # be brutally honest with yourself
+
+# --- Startup budget (keep it small on purpose) ---
+startup:
+  budget: 2000                       # in ₹
+  spent: 0
+  purchases: []                      # e.g. "- Canva Pro ₹1,200/mo" when you actually buy it
+
+# --- Pricing (from templates/pricing-cheatsheet.md) ---
+pricing:
+  model: "per_project"               # hourly | per_project | retainer | per_deliverable | package | tiered | value
+  intro_price: 1500                  # in ₹ — your launch offer
+  target_price: 2500                 # where you want to get after 2-3 clients
+  raise_after_clients: 3
+
+# --- Validation (from checklists/validation-sprint.md) ---
+validation:
+  people_to_reach: 15
+  conversations_needed: 5
+  yeses_needed: 3
+  yeses_so_far: 0
+  preorders_so_far: 0
+  deadline: "2026-08-17"
+  verified: false                    # set true only when you have 3+ yeses AND 1+ preorder
+
+# --- Outreach / clients (from templates/outreach-scripts.md) ---
+outreach:
+  sends_per_week: 5
+  sent_total: 0
+  replies: 0
+  calls_booked: 0
+  clients: 0
+  target_first_client_date: "2026-09-01"
+
+# --- Income goal (nice-to-have, keep honest) ---
+goal:
+  first_month_income: 5000           # in ₹ — small is fine, this is just proof it works
+  three_month_income: 15000
+  reinvest_share: 0.3                # portion of income to reinvest in tools/ads
+
+# --- Journal (optional — one line per day keeps momentum) ---
+journal: []
+# examples:
+#   - 2026-08-16: Picked freelance writing. Sent 5 outreach messages.
+#   - 2026-08-17: 2 replies, 1 call booked. Lowered intro price by ₹300 after one "too expensive."
